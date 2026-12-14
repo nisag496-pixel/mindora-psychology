@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mindora | Psikoloji Merkezi</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #faf6ff;
+            color: #35264d;
+        }
+
+        header {
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: white;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #8054c7;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #49375f;
+            margin-left: 22px;
+        }
+
+        .hero {
+            min-height: 550px;
+            padding: 100px 10%;
+            background: linear-gradient(120deg, #e9d9ff, #ffe4d5);
+            display: flex;
+            align-items: center;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            max-width: 650px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.8;
+            max-width: 550px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 15px 28px;
+            background: #8054c7;
+            color: white;
+            border-radius: 30px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #59358f;
+            transform: translateY(-4px);
+        }
+
+        .services {
+            padding: 75px 8%;
+            text-align: center;
+        }
+
+        .services h2 {
+            font-size: 34px;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 35px;
+            width: 280px;
+            border-radius: 20px;
+            box-shadow: 0 8px 25px #00000010;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card h3 {
+            color: #8054c7;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #35264d;
+            color: white;
+        }
+
+        @media(max-width: 650px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 5px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Mindora ✦</div>
+
+    <nav>
+        <a href="#anasayfa">Ana Sayfa</a>
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#iletisim">İletişim</a>
+    </nav>
+</header>
+
+<section class="hero" id="anasayfa">
+    <div>
+        <h1>Kendini keşfetmeye hazır mısın?</h1>
+
+        <p>
+            Mindora, psikoloji ve kişisel gelişim
+            hakkında güvenilir bilgiler sunan
+            modern bir keşif alanıdır.
+        </p>
+
+        <a href="#hizmetler" class="btn">
+            Keşfetmeye Başla →
+        </a>
+    </div>
+</section>
+
+<section class="services" id="hizmetler">
+    <h2>Keşif Alanlarımız</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🧠 Psikoloji</h3>
+            <p>İnsan zihnini ve davranışlarını tanı.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌸 Kişisel Gelişim</h3>
+            <p>Kendini tanıma ve gelişim yolculuğunu keşfet.</p>
+        </div>
+
+        <div class="card">
+            <h3>✨ İyi Yaşam</h3>
+            <p>Duygusal farkındalık hakkında bilgi edin.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer id="iletisim">
+    © 2026 Mindora | Psikoloji ve Danışmanlık
+</footer>
+
+</body>
+</html>
